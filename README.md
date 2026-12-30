@@ -27,4 +27,4 @@ Enter study hours between 1 and 10 when prompted.
 The model learns a straight-line relationship between study hours and marks. It uses 80% of the sample for training and 20% for testing. Mean absolute error measures the average absolute difference between predicted and actual marks on the test set.
 
 ## Limitations
-The dataset is synthetic and contains only ten examples. The result is a demonstration, not a reliable prediction of real student performance. Other factors such as attendance and prior knowledge are not included.
+The dataset is synthetic and contains only ten examples. The result is a demonstration, not a reliable prediction of real student performance. Other factors such as attendance and prior knowledge are not included .
