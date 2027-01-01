@@ -3,8 +3,8 @@
 A beginner machine learning project that predicts marks out of 100 from study hours using linear regression.
 
 ## Features
-- Loads a small CSV dataset
-- Trains and tests a regression model
+- Loads a small CSV Dataset
+- Trains and tests a Regression Model
 - Reports mean absolute error on the test set
 - Accepts study hours and predicts marks
 
